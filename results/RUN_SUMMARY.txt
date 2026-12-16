@@ -1,0 +1,6 @@
+Research run complete.
+Selected forecasting model: Logit
+Protocol: fccb679152cd71406ca3
+Backtest mode: lagged_retrospective
+Do not confuse failure-labelled origins with distinct failures.
+Review audit/failure_opportunities.csv, RQ4_leave_one_failure_out.csv, source lineage and all coverage losses.

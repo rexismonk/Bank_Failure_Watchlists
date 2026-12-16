@@ -1,0 +1,5 @@
+period,rule,eligible_failures,failures_flagged,failure_recall,exposure_recall,access_recall,access_denominator,exposure_denominator,median_lead_days,baseline
+2014–2019,local,37,0,0.0,0.0,0.0,3.0,5.70233041577984,,local_exposure_only
+2014–2019,national,37,0,0.0,0.0,0.0,3.0,5.70233041577984,,branch_deposits_only
+2020–2025,local,11,0,0.0,0.0,0.0,3.0,4.358781956626025,,local_exposure_only
+2020–2025,national,11,2,0.18181818181818182,0.41752716377280796,0.0,3.0,4.358781956626025,325.0,branch_deposits_only

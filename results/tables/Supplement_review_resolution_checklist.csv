@@ -1,0 +1,16 @@
+item,status,evidence,next_action
+Primary arithmetic,verified,Regenerated watchlists and event coverage match archived primary results.,None for this check.
+Forecast dependence,implemented,All saved model families and raw/calibrated probabilities receive identical capacity.,Interpret model reversals; do not reselect the primary model on test outcomes.
+Quarterly versus event objective,implemented,Matched quarterly outcomes and 0/1/2/4-quarter cooldown policies exported.,"Cooldowns are post-review sensitivities, not evidence of the causal benefit of review."
+Policy uncertainty,implemented_with_limits,Failure-resampling and 4/8-quarter paired block intervals; empty-resample suppression.,Intervals condition on fitted models. Eleven later failures remain a limitation; no generalisation guarantee.
+Tail calibration and probability transfer,implemented_with_limits,"Selected-tail observed/expected rates, weighted outcomes, raw/calibrated policies and zero-probability Brier comparison.",Do not infer precise tail calibration from sparse failures.
+2020 boundary carry-in,implemented,Includes 2019 opportunities and all scoreable 2020–2025 failures with a shared event denominator.,Treat changed opportunity exposure weights as a separate sensitivity.
+Exposure concentration 2014–2019,quantified,Largest failed-bank exposure share = 48.15%; DORAL BANK,Inspect the named case using the rank ledger and underlying branch records.
+Exposure concentration 2020–2025,quantified,Largest failed-bank exposure share = 25.43%; FIRST REPUBLIC BANK,Inspect the named case using the rank ledger and underlying branch records.
+Annual ownership transfers,audited_with_limits,Adjacent annual survey owner changes exported; event-time transfers require evidence.,Verify material transfers for influential cases. Annual differences do not identify transfer dates.
+Original data vintages,not_established,FDIC financial and SOD historical extracts are revised retrospective inputs.,Retain retrospective claims. Original-vintage validation requires independently archived historical releases.
+Branch access endpoint,descriptive_only,Three branches per period in the primary access denominator.,Supplement only; do not claim general effects on access or branch closures.
+External validity,limited,Eleven eligible failures in the later primary sample.,Do not claim stable transport across future economic regimes.
+Novelty and journal fit,requires_author_literature_review,Notebook comparisons cannot establish literature priority or editorial acceptance.,Complete a documented literature comparison and update the contribution accordingly.
+Manuscript and declarations,requires_author_completion,"Funding, conflicts, CRediT, anonymisation and AI disclosure need author confirmation.",Prepare the journal submission files after results are frozen.
+Reproduction scope,source_run_completed,Research mode recomputes source-to-result outputs; supplement mode reuses frozen predictions.,Compare fresh-run outputs against the original; execution alone does not establish exact reproduction.

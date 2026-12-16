@@ -1,0 +1,10 @@
+model,param,calibration_status,intercept,slope,selection_brier,raw_brier,calibration_origins,unique_failures,eligible_primary_family,selected_primary,selection_scope
+Ratio baseline,1.0,intercept+slope,-0.1475797838123631,1.0811901182971897,0.0029153019780827,0.0029153019780827,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Logit,0.1,intercept+slope,-0.111064399124544,0.9938132114472538,0.0029661085250382,0.0029661085250382,28254,49,True,True,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Boosted trees,7.0,intercept+slope,-0.5443374585071205,1.1948916538733558,0.0029785512003396,0.0029785512003396,28254,49,True,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+GRU,16.0,intercept+slope,-0.6269525750346358,1.0537813559506328,0.0031048345519398,0.0031048345519398,28254,49,True,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Logit snapshot,0.1,intercept+slope,-0.5333420351595599,1.0874054522401009,0.003041788955715,0.003041788955715,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Boosted trees snapshot,7.0,intercept+slope,-0.5581395085102359,1.1886945879941957,0.0030258003553573,0.0030258003553573,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+GRU snapshot,32.0,intercept+slope,-0.5884261651562029,1.0330010318468623,0.0030871726235415,0.0030871726235415,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Direct binary,0.1,intercept+slope,0.1366547481973268,1.0720725651686254,0.0029472037828775,0.0029472037828775,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.
+Pooled exits,1.0,intercept+slope,-0.1104389391381253,0.993882910971934,0.0029743580280992,0.0029743580280992,28254,49,False,False,Prespecified hazard families only; snapshot/direct baselines are comparators.

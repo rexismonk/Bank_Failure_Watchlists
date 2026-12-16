@@ -1,0 +1,13 @@
+period,comparator,method,estimate_pp,low_pp,high_pp,repetitions,distinct_failures,zero_denominator_fraction,status
+2014–2019,risk,failure_resample,-1.831441749757276,-7.0638324948305025,-0.4615475957474813,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2014–2019,risk,closure_quarter_blocks4,-1.831441749757276,-6.420200656934912,-0.45431492126084977,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2014–2019,risk,closure_quarter_blocks8,-1.831441749757276,-3.6978200804722223,-0.11751988560501231,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2014–2019,national,failure_resample,3.038752862379866,-8.234577838858469,22.92714236366944,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2014–2019,national,closure_quarter_blocks4,3.038752862379866,-5.452701020431681,17.10627286180405,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2014–2019,national,closure_quarter_blocks8,3.038752862379866,-5.2638317609173875,10.143218731547982,1000,37,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,risk,failure_resample,-3.392450626787176,-15.890559042172319,0.0,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,risk,closure_quarter_blocks4,-3.392450626787176,-10.367114312661451,0.0,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,risk,closure_quarter_blocks8,-3.392450626787176,-8.051051493128334,-0.5551674851621661,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,national,failure_resample,-33.36666227581972,-70.21865771472936,0.0,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,national,closure_quarter_blocks4,-33.36666227581972,-50.960469902072454,0.0,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
+2020–2025,national,closure_quarter_blocks8,-33.36666227581972,-52.48200574010991,0.0,1000,11,0.0,exploratory; conditional on fixed forecasts and observed failure process
