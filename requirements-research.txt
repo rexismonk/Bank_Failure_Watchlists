@@ -1,0 +1,6 @@
+-r requirements.txt
+torch>=2.6,<3
+shapely>=2.0,<3
+pyshp>=3.0,<4
+lxml>=5.3,<7
+beautifulsoup4>=4.12,<5

@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these materials, cite this software and acknowledge the public data providers."
+title: "Capacity-Constrained Early Warning for U.S. Bank Failures"
+type: software
+authors:
+  - given-names: Rutwik
+keywords:
+  - bank failure
+  - financial stability
+  - early warning
+  - competing risks
+  - watchlist allocation
