@@ -1,0 +1,9 @@
+check,passed
+horizon boundaries,True
+competing exit,True
+unknown follow-up,True
+equal capacity,True
+policy ranking,True
+unique failures,True
+fixed exposure denominator,True
+repeated review slots,True

@@ -1,0 +1,14 @@
+check,passed
+Original primary coverage reproduced,True
+Exactly K slots per primary policy and review,True
+One event per policy ledger,True
+Flagged events have actionable lead times,True
+Equal capacities cooldown 0,True
+Equal capacities cooldown 1,True
+Cooldown enforced 1,True
+Equal capacities cooldown 2,True
+Cooldown enforced 2,True
+Equal capacities cooldown 4,True
+Cooldown enforced 4,True
+All new figures are PDF,True
+New figures have CSV plot data,True

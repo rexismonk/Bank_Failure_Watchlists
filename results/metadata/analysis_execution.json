@@ -1,0 +1,9 @@
+{
+  "mode": "research",
+  "code_build": "b9a6effcca56e5a97afc9af62e045bc6990e11e77309885e7179bc1ec01b491c",
+  "protocol": "fccb679152cd71406ca3",
+  "completed_utc": "2026-12-16T11:28:53.400949+00:00",
+  "primary_model": "Logit",
+  "post_review_sensitivities": true,
+  "source_reproduction": true
+}

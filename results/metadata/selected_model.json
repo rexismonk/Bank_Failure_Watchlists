@@ -1,0 +1,15 @@
+{
+  "selected": "Logit",
+  "parameters": {
+    "Ratio baseline": 1.0,
+    "Logit": 0.1,
+    "Boosted trees": 7,
+    "GRU": 16,
+    "Logit snapshot": 0.1,
+    "Boosted trees snapshot": 7,
+    "GRU snapshot": 32,
+    "Direct binary": 0.1,
+    "Pooled exits": 1.0
+  },
+  "protocol": "fccb679152cd71406ca3"
+}

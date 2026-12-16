@@ -1,0 +1,18 @@
+normalized_field,fdic_field,interpretation,source
+assets,ASSET,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+equity,EQ,FDIC EQ: equity capital; keep raw EQTOT for comparison.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+loans,LNLSGR,FDIC LNLSGR gross-loan basis used consistently; adjusted LNLSGRJ is retained for audit.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+deposits,DEP,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+domestic_deposits,DEPDOM,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+cash,CHBAL,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+past_due90,P9LNLS,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+nonaccrual,NALNLS,Use NALNLS + P9LNLS. NCLNLS already includes both and must not be added again.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+net_income_ytd,NETINC,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+provisions_ytd,ELNATR,"FDIC ELNATR credit-loss provisions, not a silent coalesce with ELNLOS; CECL changes remain an interpretation limit.",https://api.fdic.gov/banks/docs/risview_properties.yaml
+chargeoffs_ytd,DRLNLS,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+recoveries_ytd,CRLNLS,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+htm,SCHA,FDIC SCHA securities at amortized/held-to-maturity basis; retain source dictionary.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+afs,SCAF,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+construction,LNRECONS,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+ci,LNCI,Retain original FDIC amount; do not replace missing with zero.,https://api.fdic.gov/banks/docs/risview_properties.yaml
+uninsured,DEPUNINS,FDIC estimate; excluded from model inputs by default until applicability is reviewed.,https://api.fdic.gov/banks/docs/risview_properties.yaml

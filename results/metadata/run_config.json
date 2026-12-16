@@ -1,0 +1,69 @@
+{
+  "RUN_STAGE": "research",
+  "INPUT_ROOT": "/kaggle/input",
+  "OUTPUT_ROOT": "/kaggle/working/bank_watchlists_verified_v1",
+  "AUTO_DOWNLOAD_FDIC": true,
+  "RECONCILIATION_CONFIRMED": true,
+  "BACKTEST_MODE": "lagged_retrospective",
+  "PIPELINE_VERSION": "3.0-review",
+  "CALL_FORMS": [
+    31,
+    41,
+    51
+  ],
+  "CALL_REPORT_LAG_DAYS": 45,
+  "DOWNLOAD_WORKERS": 3,
+  "EXPOSURE_SCOPE": "50_states_DC_Puerto_Rico",
+  "INCLUDE_UNINSURED_ESTIMATE": false,
+  "AUTO_INSTALL_GEO": true,
+  "EXPORT_SOURCE_BUNDLE": true,
+  "FROZEN_SOURCES_ONLY": true,
+  "START": "2001-03-31",
+  "END": "2025-12-31",
+  "FOLLOWUP_END": "2025-12-31",
+  "SEED": 120427,
+  "THREADS": 4,
+  "HISTORY": 8,
+  "K": 25,
+  "BUDGETS": [
+    10,
+    25,
+    50
+  ],
+  "MIN_TRAIN_FAILURES": 8,
+  "MIN_INTERVAL_FAILURES": 10,
+  "BOOTSTRAPS": 400,
+  "BLOCK_QUARTERS": [
+    4,
+    8
+  ],
+  "GRU_EPOCHS": 18,
+  "GRU_BATCH": 4096,
+  "GRU_SEEDS": [
+    120427,
+    120428,
+    120429
+  ],
+  "RUN_EXPANDING": true,
+  "RUN_LAG_SENSITIVITY": true,
+  "HQ_SHARE_THRESHOLD": 0.8,
+  "MIN_ALTERNATIVE_PROVIDERS": 2,
+  "REQUIRE_POPULATION": true,
+  "TUNING_FOLDS": [
+    [
+      "2007-12-31",
+      2008
+    ],
+    [
+      "2009-12-31",
+      2010
+    ],
+    [
+      "2010-12-31",
+      2011
+    ]
+  ],
+  "CALIBRATION_TRAIN_CUTOFF": "2011-12-31",
+  "CALIBRATION_ORIGIN_YEAR": 2012,
+  "FROZEN_CUTOFF": "2013-12-31"
+}

@@ -1,0 +1,27 @@
+year,release_date,evidence_url,precision,vintage
+2000,2000-12-31,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2001,2001-12-31,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2002,2002-11-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2003,2003-11-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2004,2004-11-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2005,2005-11-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,month; conservative last day,amended_retrospective
+2006,2006-10-13,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2007,2007-10-11,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2008,2008-10-08,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2009,2009-10-15,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2010,2010-10-07,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2011,2011-10-04,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2012,2012-10-01,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2013,2013-09-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2014,2014-09-29,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2015,2015-09-28,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2016,2016-09-30,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2017,2017-10-03,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2018,2018-09-14,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2019,2019-09-13,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2020,2020-09-18,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2021,2021-09-03,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2022,2022-09-16,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2023,2023-09-22,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2024,2024-09-20,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
+2025,2025-09-19,https://banks.data.fdic.gov/bankfind-suite/help?helpTopic=summary-of-deposits-data-amendments,day,amended_retrospective
