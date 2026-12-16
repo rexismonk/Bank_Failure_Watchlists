@@ -44,4 +44,9 @@ The supplied results archive supports reanalysis from frozen predictions. A full
 
 ## Citation and licensing
 
-Use [CITATION.cff](CITATION.cff) for project attribution and [docs/data-sources.md](docs/data-sources.md) to credit the source agencies. See [NOTICE.md](NOTICE.md) for licensing status and [docs/publishing.md](docs/publishing.md) for the upload instructions.
+Use [CITATION.cff](CITATION.cff) to cite this project and
+[docs/data-sources.md](docs/data-sources.md) to credit the source agencies.
+
+The project code is licensed under the [MIT License](LICENSE).
+Third-party source data retain their applicable terms.
+See [NOTICE.md](NOTICE.md) for attribution details.
